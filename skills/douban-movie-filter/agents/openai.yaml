@@ -1,0 +1,4 @@
+interface:
+  display_name: "豆瓣电影筛选"
+  short_description: "按评分、人数、年份、地区和类型组合选片，排除已看并补充电影详情"
+  default_prompt: "用 $douban-movie-filter 找 2015 年以来豆瓣 8 分以上、至少 5 万人评价的悬疑电影，排除恐怖片，按评分列出前 10 部。"
